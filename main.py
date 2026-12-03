@@ -4,16 +4,28 @@
 Writes a single original patch-note line to
 $MAKEFUN_OUTPUT_DIR/entry.txt (default /output) and self-validates it:
 exactly one line, 1-180 characters, not only whitespace.
+
+Revision (editor pass, 2026-12-03): the first line -- printers jamming
+only when the document is urgent -- was replaced. Critique: the printer
+premise is a borrowed, much-told joke with a predictable turn, and its
+closing ("like everything else on Earth") spends the punchline position
+on a vague shrug. The new line keeps the same dry "Fixed:" changelog
+voice but uses a fresher, more specific premise (traffic lights turning
+red just as you approach) and lands its turn in the final words: the
+deadpan rationale "to save you the suspense" frames the annoyance
+itself as a deliberate feature, which is the joke.
 """
 
 import os
 import sys
 
 # The patch note: a dry changelog fix for a true, mildly annoying fact
-# of life on Earth -- printers that only ever jam when it matters.
+# of life on Earth -- traffic lights that always seem to turn red just
+# as you reach them. The fix frames the annoyance as a feature, with a
+# deadpan rationale doing the work of the punchline.
 LINE = (
-    "Fixed: printers no longer jam only when the document is urgent; "
-    "they now jam at random, like everything else on Earth."
+    "Fixed: traffic lights now turn red as you approach, "
+    "to save you the suspense."
 )
 
 
